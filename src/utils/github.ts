@@ -9,6 +9,9 @@ export async function getGithubContributions() {
   const token = import.meta.env.GITHUB_TOKEN;
   const username = import.meta.env.GITHUB_USERNAME;
 
+  console.log("Token loaded:", !!token);
+  console.log("Username:", username);
+
   const client = graphql.defaults({
     headers: {
       authorization: `Bearer ${token}`,
